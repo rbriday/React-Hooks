@@ -1,0 +1,42 @@
+.count{
+  background: #d4b8b8;
+  width: 500px;
+  height: 300px;
+  padding: 50px;
+  margin:  0 auto;
+  text-align: center;
+}
+.count h2{
+  color: rgb(41, 15, 133);
+  text-align: center;
+  font-size: 40px;
+  background: white;
+  padding: 5px;
+}
+.count button{
+  border: 2px solid rgb(57, 57, 235);
+  margin: 5px;
+  padding: 10px 20px;
+  border-radius: 15px;
+  background: rgb(57, 57, 235);
+  color: #fff;
+  font-size: 30px;
+  cursor: pointer;
+}
+.todos{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.todo{
+  padding: 15px;
+  border: 2px solid red;
+  border-radius: 15px;
+  text-align: center;
+  transition: all .3s;
+}
+.todo:hover{
+  background: rgb(27, 36, 27);
+  border: 2px solid yellow ;
+  color: #fff;  
+}
